@@ -1,0 +1,112 @@
+body{
+    background-color:#91C4C3;
+}
+.container {
+    display: flex;
+    justify-content:space-evenly;
+    flex-wrap: wrap;
+    padding:20px;       
+     
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color:#80A1BA ;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+ .nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #80A1BA;
+  flex-wrap: wrap;
+  position: relative;  
+       
+  width: 100%;        
+  padding: 10px 20px;      
+}
+
+.nav img{
+    height: 60px;
+    width: 60px;
+    border-radius: 40px;
+    padding: 14px;
+}
+ .nav h1{
+    color: #432323;
+    font-weight: bolder;
+    padding: 21px;
+    font-size: 32px;
+    margin-right: auto;   
+    font-size: ;            
+}
+marquee img {
+    border-radius: 20px;
+    margin: 10px;
+     
+    
+}
+.demon:hover img,.naruto:hover img,.one:hover img,.spy:hover img,.stone:hover img{
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px black;
+    transform: scale(1.1);
+    
+     
+}
+.demon:hover h2,
+.naruto:hover h2,
+.one:hover h2,
+.spy:hover h2,
+.stone:hover h2{
+    color:white;
+    width: 100%;
+    height: 50px;
+    text-align: center;
+    background-color:rgba(21, 21, 21, 0.9);
+    position:relative;
+    top:-50px;
+    border-radius: 20px;
+    transform: scale(1.1);
+     
+}
+/* #b2:hover{
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px black;
+    transform: scale(1.1);
+}
+#b3:hover{
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px black;
+    transform: scale(1.1);
+}
+#b4:hover{
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px black;
+    transform: scale(1.1);
+
+}
+#b5:hover{
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px black;
+    transform: scale(1.1);
+}
+#a1{
+    width: 100%;
+    text-align: center;
+    background-color:rgba(21, 21, 21, 0.9);
+    position:relative;
+    top:-50px;
+} */
